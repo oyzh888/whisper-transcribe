@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.json
